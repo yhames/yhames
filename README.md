@@ -1,6 +1,6 @@
 # yhames
 
-**Developer exploring robots and 3D space**
+**Application developer exploring robots and 3D space**
 
 <a href="https://yhames.tistory.com/" target="_blank" rel="noopener noreferrer">
   <img alt="Blog" src="https://img.shields.io/badge/Blog-%23000000?style=for-the-badge&logo=tistory&logoColor=white">
@@ -18,10 +18,10 @@ English | [한국어](README.ko.md)
 ## 🌱 Exploring
 
 - 🗺️ **SLAM**: how robots map and localize themselves in the real world
-- ✨ **3D Gaussian Splatting**: reconstructing and rendering real-world scenes *(just started)*
-- 🎮 **Game Development**: Unity and Unreal Engine
-- 📚 **RAG Systems**: retrieval-augmented generation with LLMs *(just started)*
+- ✨ **3D Gaussian Splatting**: reconstructing and rendering real-world scenes
+- 📚 **RAG Systems**: retrieval-augmented generation with LLMs
 - 🔌 **Embedded Systems**: ongoing self-study through online courses
+- 🎮 **Game Development**: Unity and Unreal Engine
 
 ## 🛠️ Tech Stack
 
@@ -82,8 +82,4 @@ English | [한국어](README.ko.md)
 
 <div>
   <img src="https://streak-stats.demolab.com?user=yhames&theme=material-palenight&hide_border=true&background=20232a&ring=58A6FF&fire=58A6FF&currStreakLabel=58A6FF" width=94% />
-</div>
-
-<div>
-  <img src="https://ghchart.rshah.org/58A6FF/yhames" width=94% />
 </div>

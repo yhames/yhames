@@ -1,6 +1,6 @@
 # yhames
 
-**로봇과 3D 공간을 탐구하는 개발자**
+**로봇과 3D 공간을 탐구하는 애플리케이션 개발자**
 
 <a href="https://yhames.tistory.com/" target="_blank" rel="noopener noreferrer">
   <img alt="Blog" src="https://img.shields.io/badge/Blog-%23000000?style=for-the-badge&logo=tistory&logoColor=white">
@@ -18,10 +18,10 @@
 ## 🌱 공부하는 분야
 
 - 🗺️ **SLAM**: 로봇이 실제 공간에서 지도를 만들고 자기 위치를 찾는 방법
-- ✨ **3D 가우시안 스플래팅**: 실제 공간을 3D로 재구성하고 렌더링하기 *(시작 단계)*
-- 🎮 **게임 개발**: Unity, Unreal Engine
-- 📚 **RAG 시스템**: LLM과 검색을 결합한 생성 *(시작 단계)*
+- ✨ **3D 가우시안 스플래팅**: 실제 공간을 3D로 재구성하고 렌더링하기
+- 📚 **RAG 시스템**: LLM과 검색을 결합한 생성
 - 🔌 **임베디드 시스템**: 온라인 강의로 꾸준히 공부 중
+- 🎮 **게임 개발**: Unity, Unreal Engine
 
 ## 🛠️ 기술 스택
 
@@ -82,8 +82,4 @@
 
 <div>
   <img src="https://streak-stats.demolab.com?user=yhames&theme=material-palenight&hide_border=true&background=20232a&ring=58A6FF&fire=58A6FF&currStreakLabel=58A6FF" width=94% />
-</div>
-
-<div>
-  <img src="https://ghchart.rshah.org/58A6FF/yhames" width=94% />
 </div>
