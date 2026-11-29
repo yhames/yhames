@@ -10,7 +10,7 @@ English | [한국어](README.ko.md)
 
 ## 🛤️ Journey
 
-- 🎓 **Embedded Systems**: where I first started developing
+- 🔌 **Embedded Systems**: where I first started developing
 - 🏫 **42Seoul**: learned systems programming from the ground up in C/C++
 - 🖥️ **Backend Developer**: built server applications with Java and Spring
 - 🤖 **Robotics**: now working with the Spot robot, picking up Python and FastAPI along the way
@@ -20,7 +20,7 @@ English | [한국어](README.ko.md)
 - 🗺️ **SLAM**: how robots map and localize themselves in the real world
 - ✨ **3D Gaussian Splatting**: reconstructing and rendering real-world scenes
 - 📚 **RAG Systems**: retrieval-augmented generation with LLMs
-- 🔌 **Embedded Systems**: ongoing self-study through online courses
+- 🔧 **Embedded Systems**: ongoing self-study through online courses
 - 🎮 **Game Development**: Unity and Unreal Engine
 
 ## 🛠️ Tech Stack
@@ -31,7 +31,7 @@ English | [한국어](README.ko.md)
     <td>
       <img alt="C" src="https://img.shields.io/badge/C-%23A8B9CC?style=for-the-badge&logo=c&logoColor=white">
       <img alt="C++" src="https://img.shields.io/badge/C%2B%2B-%2300599C?style=for-the-badge&logo=cplusplus&logoColor=white">
-      <img alt="Java" src="https://img.shields.io/badge/Java-%23007396?style=for-the-badge&logo=openjdk&logoColor=white">
+      <img alt="Java" src="https://img.shields.io/badge/Java-%23ED8B00?style=for-the-badge&logo=openjdk&logoColor=white">
       <img alt="Python" src="https://img.shields.io/badge/Python-%233776AB?style=for-the-badge&logo=python&logoColor=white">
     </td>
   </tr>
@@ -73,7 +73,7 @@ English | [한국어](README.ko.md)
   </tr>
 </table>
 
-## 🌿 Activity
+## 📈 Activity
 
 <div>
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=yhames&layout=donut&show_icons=true&theme=material-palenight&hide_border=true&bg_color=20232a&icon_color=58A6FF&text_color=fff&title_color=58A6FF&count_private=true" width=38% />
