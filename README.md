@@ -1,5 +1,3 @@
-<div align="center">
-
 # yhames
 
 **Developer exploring robots and 3D space**
@@ -10,11 +8,9 @@
 
 English | [한국어](README.ko.md)
 
-</div>
-
 ## 🛤️ Journey
 
-- 🎓 **Embedded Systems**: where it all started, back in university
+- 🎓 **Embedded Systems**: where I first started developing
 - 🏫 **42Seoul**: learned systems programming from the ground up in C/C++
 - 🖥️ **Backend Developer**: built server applications with Java and Spring
 - 🤖 **Robotics**: now working with the Spot robot, picking up Python and FastAPI along the way
