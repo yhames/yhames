@@ -2,12 +2,6 @@
   <img alt="Static Badge" src="https://img.shields.io/badge/Blog-%23A07DC4?style=for-the-badge&logo=tistory">
 </a>
 
-<!-- 
-<div>
-  [![Solved.ac Profile](http://mazassumnida.wtf/api/generate_badge?boj=yhames)](https://solved.ac/yhames)
-  [![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=yhames&langs_count=6&layout=compact)](https://github.com/yhames/yhames)
-</div>
--->
 <div>
 <a href="https://github.com/yhames/github-readme-stats">
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=yhames&layout=donut&show_icons=true&theme=material-palenight&hide_border=true&bg_color=20232a&icon_color=58A6FF&text_color=fff&title_color=58A6FF&count_private=true" width=38% />
