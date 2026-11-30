@@ -58,10 +58,11 @@ English | [한국어](README.ko.md)
     </td>
   </tr>
   <tr>
-    <td><b>Game</b></td>
+    <td><b>3D &amp; Game</b></td>
     <td>
       <img alt="Unity" src="https://img.shields.io/badge/Unity-%23000000?style=for-the-badge&logo=unity&logoColor=white">
       <img alt="Unreal Engine" src="https://img.shields.io/badge/Unreal%20Engine-%230E1128?style=for-the-badge&logo=unrealengine&logoColor=white">
+      <img alt="Three.js" src="https://img.shields.io/badge/Three.js-%23000000?style=for-the-badge&logo=threedotjs&logoColor=white">
     </td>
   </tr>
   <tr>
